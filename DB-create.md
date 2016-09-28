@@ -4,12 +4,14 @@
 
 Для Linux
 * ./gradlew update
+
 Для Windows:
 * gradlew.bat update
 
 Обновить только структуру БД, основные данные, и добавить тестовые данные:
 
-* Для Linux
+Для Linux
 ** ./gradlew updateDev
-* Для Windows:
+
+Для Windows:
 ** gradlew.bat updateDev
