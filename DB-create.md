@@ -11,7 +11,7 @@
 Обновить только структуру БД, основные данные, и добавить тестовые данные:
 
 Для Linux
-** ./gradlew updateDev
+* ./gradlew updateDev
 
 Для Windows:
-** gradlew.bat updateDev
+* gradlew.bat updateDev
