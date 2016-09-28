@@ -1,9 +1,10 @@
-** Database
+### Database
+
 Обновить только структуру БД и основные данные:
-./gradlew update
+* ./gradlew update
 Для Windows:
-gradlew.bat update
+* gradlew.bat update
 Обновить только структуру БД, основные данные, и добавить тестовые данные:
-./gradlew updateDev
+* ./gradlew updateDev
 Для Windows:
-gradlew.bat updateDev
+* gradlew.bat updateDev
