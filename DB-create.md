@@ -1,4 +1,4 @@
-Database
+** Database
 Обновить только структуру БД и основные данные:
 ./gradlew update
 Для Windows:
